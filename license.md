@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/7HBqMstlgyozCg7eu">
+  <a href="https://share.google/FZAUvHdSN0Pz2JK9t">
     <img src="https://img.shields.io/badge/LAUNCH_ENGINE-2ecc71?style=for_the_badge&logo=github&labelColor=1A1A1A&color=2ecc71" alt="Launch Engine" />
   </a>
 </div>
@@ -145,7 +145,7 @@ Yes, the 2026 update specifically includes an optimized path for short-form cont
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/7HBqMstlgyozCg7eu">
+  <a href="https://share.google/FZAUvHdSN0Pz2JK9t">
     <img src="https://img.shields.io/badge/TRY_NOW-2ecc71?style=for_the_badge&logo=github&labelColor=1A1A1A&color=2ecc71" alt="Try Now" />
   </a>
 </div>
